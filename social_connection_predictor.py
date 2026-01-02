@@ -2,9 +2,6 @@
 Social Connection Strength Predictor
 A beginner-friendly AI/ML project to predict if two users will meet offline
 based on their social interaction patterns.
-
-Author: AI Assistant
-Date: 2024
 """
 
 import pandas as pd
